@@ -1,29 +1,21 @@
 ## Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.42.5`).
-20 incompatible workspaces, 0 of which are mandatory:
+12 incompatible workspaces, 7 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
-| [workspaces/pagerduty-backend](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/fix-RHIDP-8649/workspaces/pagerduty-backend) | 1.39.1 | :white_circle: |  |
-| [workspaces/apiconnect](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/fix-RHIDP-8649/workspaces/apiconnect) | 1.39.1 | :white_circle: |  |
-| [workspaces/pingidentity](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/fix-RHIDP-8649/workspaces/pingidentity) | 1.39.0 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/pingidentity/backstage.json) |
-| [workspaces/backstage](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/fix-RHIDP-8649/workspaces/backstage) | 1.39.1 | :white_circle: |  |
-| [workspaces/config-viewer](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/fix-RHIDP-8649/workspaces/config-viewer) | 1.39.1 | :white_circle: | [BS Version History](https://github.com/proberaum/backstage-plugins/commits/main/workspaces/config-viewer/backstage.json) |
-| [workspaces/dynatrace-dql](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/fix-RHIDP-8649/workspaces/dynatrace-dql) | 1.39.1 | :white_circle: | [BS Version History](https://github.com/Dynatrace/backstage-plugin/commits/main/backstage.json) |
-| [workspaces/translations](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/fix-RHIDP-8649/workspaces/translations) | 1.39.1 | :white_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/translations/backstage.json) |
-| [workspaces/kiali](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/fix-RHIDP-8649/workspaces/kiali) | 1.39.1 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/kiali/backstage.json) |
-| [workspaces/adoption-insights](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/fix-RHIDP-8649/workspaces/adoption-insights) | 1.39.1 | :white_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/adoption-insights/backstage.json) |
-| [workspaces/roadie-backstage-plugins](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/fix-RHIDP-8649/workspaces/roadie-backstage-plugins) | 1.39.1 | :white_circle: | [BS Version History](https://github.com/RoadieHQ/roadie-backstage-plugins/commits/main/backstage.json) |
-| [workspaces/rbac](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/fix-RHIDP-8649/workspaces/rbac) | 1.39.0 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/rbac/backstage.json) |
-| [workspaces/gitlab](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/fix-RHIDP-8649/workspaces/gitlab) | 1.39.1 | :white_circle: | [BS Version History](https://github.com/immobiliare/backstage-plugin-gitlab/commits/main/backstage.json) |
-| [workspaces/scaffolder-backend-module-azure-repositories](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/fix-RHIDP-8649/workspaces/scaffolder-backend-module-azure-repositories) | 1.39.1 | :white_circle: |  |
-| [workspaces/acs](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/fix-RHIDP-8649/workspaces/acs) | 1.39.1 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/acs/backstage.json) |
-| [workspaces/pagerduty-frontend](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/fix-RHIDP-8649/workspaces/pagerduty-frontend) | 1.39.1 | :white_circle: | [BS Version History](https://github.com/PagerDuty/backstage-plugin/commits/main/backstage.json) |
-| [workspaces/lightspeed](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/fix-RHIDP-8649/workspaces/lightspeed) | 1.39.1 | :white_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/lightspeed/backstage.json) |
-| [workspaces/marketplace](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/fix-RHIDP-8649/workspaces/marketplace) | 1.39.1 | :white_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/marketplace/backstage.json) |
-| [workspaces/tech-insights](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/fix-RHIDP-8649/workspaces/tech-insights) | 1.39.0 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/tech-insights/backstage.json) |
-| [workspaces/github-notifications](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/fix-RHIDP-8649/workspaces/github-notifications) | 1.39.1 | :white_circle: | [BS Version History](https://github.com/proberaum/backstage-plugins/commits/main/workspaces/github-notifications/backstage.json) |
-| [workspaces/orchestrator](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/fix-RHIDP-8649/workspaces/orchestrator) | 1.39.1 | :white_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/orchestrator/backstage.json) |
+| [workspaces/pagerduty-backend](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/pagerduty-backend) | 1.39.1 | :red_circle: |  |
+| [workspaces/backstage](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/backstage) | 1.39.1 | :red_circle: |  |
+| [workspaces/roadie-backstage-plugins](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/roadie-backstage-plugins) | 1.39.1 | :red_circle: | [BS Version History](https://github.com/RoadieHQ/roadie-backstage-plugins/commits/main/backstage.json) |
+| [workspaces/rbac](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/rbac) | 1.39.0 | :red_circle: | [Automatic PR](https://github.com/polasudo/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__rbac) |
+| [workspaces/gitlab](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/gitlab) | 1.39.1 | :red_circle: | [BS Version History](https://github.com/immobiliare/backstage-plugin-gitlab/commits/main/backstage.json) |
+| [workspaces/scaffolder-backend-module-azure-repositories](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/scaffolder-backend-module-azure-repositories) | 1.39.1 | :red_circle: |  |
+| [workspaces/pagerduty-frontend](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/pagerduty-frontend) | 1.39.1 | :red_circle: | [BS Version History](https://github.com/PagerDuty/backstage-plugin/commits/main/backstage.json) |
+| [workspaces/apiconnect](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/apiconnect) | 1.39.1 | :white_circle: |  |
+| [workspaces/dynatrace-dql](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/dynatrace-dql) | 1.39.1 | :white_circle: | [BS Version History](https://github.com/Dynatrace/backstage-plugin/commits/main/backstage.json) |
+| [workspaces/acs](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/acs) | 1.39.1 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/acs/backstage.json) |
+| [workspaces/tech-insights](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/tech-insights) | 1.39.0 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/tech-insights/backstage.json) |
+| [workspaces/orchestrator](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/orchestrator) | 1.39.1 | :white_circle: | [Automatic PR](https://github.com/polasudo/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__orchestrator) |
 
 ### How to fix
 You have 3 main options:
