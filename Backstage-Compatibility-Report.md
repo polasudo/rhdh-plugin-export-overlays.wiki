@@ -1,12 +1,9 @@
 ## Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.42.5`).
-8 incompatible workspaces, 3 of which are mandatory:
+5 incompatible workspaces, 0 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
-| [workspaces/pagerduty-backend](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/pagerduty-backend) | 1.39.1 | :red_circle: |  |
-| [workspaces/roadie-backstage-plugins](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/roadie-backstage-plugins) | 1.39.1 | :red_circle: | [BS Version History](https://github.com/RoadieHQ/roadie-backstage-plugins/commits/main/backstage.json) |
-| [workspaces/pagerduty-frontend](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/pagerduty-frontend) | 1.39.1 | :red_circle: | [BS Version History](https://github.com/PagerDuty/backstage-plugin/commits/main/backstage.json) |
 | [workspaces/apiconnect](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/apiconnect) | 1.39.1 | :white_circle: |  |
 | [workspaces/dynatrace-dql](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/dynatrace-dql) | 1.39.1 | :white_circle: | [BS Version History](https://github.com/Dynatrace/backstage-plugin/commits/main/backstage.json) |
 | [workspaces/acs](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/acs) | 1.39.1 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/acs/backstage.json) |
