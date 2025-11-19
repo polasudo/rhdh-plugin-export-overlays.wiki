@@ -1,6 +1,6 @@
 # Workspace Status: `feature/RHIDP-9450`
 
-**Last Updated:** 2025-11-19 13:48 UTC
+**Last Updated:** 2025-11-19 14:10 UTC
 
 **Total Workspaces:** 64
 
@@ -8,8 +8,8 @@
 
 ## Workspace Overview
 
-| Type | Workspace | Metadata | Source | Commit Date | Backstage Version | Plugins | Pending Updates |
-|:----:|-----------|:--------:|--------|-------------|------------------|---------|----------------|
+| Type | Workspace | Metadata | Source | Commit Date | Backstage Version | Plugins |
+|:----:|-----------|:--------:|--------|-------------|------------------|---------|
 | [🌳](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/feature/RHIDP-9450/workspaces/3scale/source.json "Monorepo (workspace-based)") | [3scale](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/feature/RHIDP-9450/workspaces/3scale) | ✅ Available | [backstage/community-plugins@7473e9e](https://github.com/backstage/community-plugins/tree/7473e9e414fce169c7baf42b24cc853734ca8332/workspaces/3scale) |  | `1.42.5` | <br>🔸 `plugins/3scale-backend`🤝 Community | ✅ No |
 | [🌳](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/feature/RHIDP-9450/workspaces/acr/source.json "Monorepo (workspace-based)")<br>🔄 Has overlays | [acr](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/feature/RHIDP-9450/workspaces/acr) | ✅ Available | [backstage/community-plugins@903fcb4](https://github.com/backstage/community-plugins/tree/903fcb4e3acee3e36fded720e936be0ecca0fefd/workspaces/acr) | 2025-09-24 | `1.42.5` | <br>🔸 `plugins/acr`✅ Supported | ✅ No |
 | [🌳](https://github.com/redhat-developer/rhdh-plugin-export-overlays/blob/feature/RHIDP-9450/workspaces/acs/source.json "Monorepo (workspace-based)") | [acs](https://github.com/redhat-developer/rhdh-plugin-export-overlays/tree/feature/RHIDP-9450/workspaces/acs) | 🔴 Missing | [backstage/community-plugins@d27bb85](https://github.com/backstage/community-plugins/tree/d27bb85cb9a8e28bdc486b0cffb81adc0aa3cb6d/workspaces/acs) |  | `1.42.5` | <br>🔸 `plugins/acs` | ✅ No |
