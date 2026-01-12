@@ -1,10 +1,9 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.45.3`).
-33 incompatible workspaces, 11 of which are mandatory:
+31 incompatible workspaces, 10 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
-| [workspaces/quay](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/quay) | 1.42.3 | :red_circle: | [Automatic PR](https://github.com/polasudo/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__quay) |
 | [workspaces/azure-devops](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/azure-devops) | 1.42.3 | :red_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/azure-devops/backstage.json) |
 | [workspaces/scaffolder-relation-processor](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/scaffolder-relation-processor) | 1.42.5 | :red_circle: | [Automatic PR](https://github.com/polasudo/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__scaffolder-relation-processor) |
 | [workspaces/homepage](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/homepage) | 1.42.5 | :red_circle: | [Automatic PR](https://github.com/polasudo/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__homepage) |
@@ -34,7 +33,6 @@ Some workspaces have a backstage version (in sources or in their overlay folder)
 | [workspaces/ai-integrations](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/ai-integrations) | 1.42.5 | :white_circle: | [Automatic PR](https://github.com/polasudo/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__ai-integrations) |
 | [workspaces/tech-insights](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/tech-insights) | 1.39.0 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/tech-insights/backstage.json) |
 | [workspaces/env-viewer](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/env-viewer) | 1.44.0 | :white_circle: | [BS Version History](https://github.com/proberaum/backstage-plugins/commits/main/workspaces/env-viewer/backstage.json) |
-| [workspaces/scorecard](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/scorecard) | 1.42.5 | :white_circle: | [Automatic PR](https://github.com/polasudo/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__scorecard) |
 | [workspaces/github-notifications](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/github-notifications) | 1.42.5 | :white_circle: | [BS Version History](https://github.com/proberaum/backstage-plugins/commits/main/workspaces/github-notifications/backstage.json) |
 | [workspaces/mcp-chat](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/mcp-chat) | 1.42.0 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/mcp-chat/backstage.json) |
 
