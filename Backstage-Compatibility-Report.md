@@ -1,14 +1,13 @@
 #### Backstage-incompatible workspaces
 
 Some workspaces have a backstage version (in sources or in their overlay folder) which is *__incompatible__* with the target Backstage version (`1.45.3`).
-9 incompatible workspaces, 0 of which are mandatory:
+8 incompatible workspaces, 0 of which are mandatory:
 | Folder | Backstage version | Mandatory | Info |
 |--------|-------------------|-----------|-------|
 | [workspaces/mta](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/mta) | 1.42.5 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/mta/backstage.json) |
 | [workspaces/apiconnect](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/apiconnect) | 1.40.0 | :white_circle: |  |
 | [workspaces/aws-ecs](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/aws-ecs) | 1.43.1 | :white_circle: | [BS Version History](https://github.com/awslabs/backstage-plugins-for-aws/commits/main/backstage.json) |
 | [workspaces/dynatrace-dql](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/dynatrace-dql) | 1.42.5 | :white_circle: | [BS Version History](https://github.com/Dynatrace/backstage-plugin/commits/main/backstage.json) |
-| [workspaces/openshift-image-registry](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/openshift-image-registry) | 1.42.5 | :white_circle: | [Automatic PR](https://github.com/polasudo/rhdh-plugin-export-overlays/pulls?q=is:pr+is:open+head:workspaces/main__openshift-image-registry) |
 | [workspaces/redhat-resource-optimization](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/redhat-resource-optimization) | 1.39.0 | :white_circle: | [BS Version History](https://github.com/redhat-developer/rhdh-plugins/commits/main/workspaces/redhat-resource-optimization/backstage.json) |
 | [workspaces/scaffolder-backend-module-azure-repositories](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/scaffolder-backend-module-azure-repositories) | 1.29.0 | :white_circle: |  |
 | [workspaces/acs](https://github.com/polasudo/rhdh-plugin-export-overlays/tree/main/workspaces/acs) | 1.40.2 | :white_circle: | [BS Version History](https://github.com/backstage/community-plugins/commits/main/workspaces/acs/backstage.json) |
