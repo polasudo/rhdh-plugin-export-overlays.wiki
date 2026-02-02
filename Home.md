@@ -14,20 +14,20 @@ Welcome to the documentation for the `rhdh-plugin-export-overlays` repository.
 
 ## Quick Start
 
-- **New to this repo?** Start with [[Getting Started|Getting-Started]]
-- **Adding a plugin?** See [[Adding a New Plugin|Getting-Started#adding-a-new-plugin]]
-- **Plugin owner?** Review [[Plugin Owner Guide|Plugin-Owner-Guide]]
+- **New to this repo?** Start with [Getting Started](Getting-Started)
+- **Adding a plugin?** See [Adding a New Plugin](Getting-Started#adding-a-new-plugin)
+- **Plugin owner?** Review [Plugin Owner Guide](Plugin-Owner-Guide)
 
 ## Documentation
 
 | Guide | Description |
 |-------|-------------|
-| [[Getting Started|Getting-Started]] | Core concepts, repository structure |
-| [[Export Tools|Export-Tools]] | CLI arguments, workflow inputs |
-| [[Plugin Owner Guide|Plugin-Owner-Guide]] | Maintenance responsibilities |
-| [[Metadata Synchronization|Metadata-Synchronization]] | Keeping source and overlay in sync |
-| [[Version Updates|Version-Updates]] | Backstage version management |
-| [[Patch Management|Patch-Management]] | Creating and maintaining patches |
+| [Getting Started](Getting-Started) | Core concepts, repository structure |
+| [Export Tools](Export-Tools) | CLI arguments, workflow inputs |
+| [Plugin Owner Guide](Plugin-Owner-Guide) | Maintenance responsibilities |
+| [Metadata Synchronization](Metadata-Synchronization) | Keeping source and overlay in sync |
+| [Version Updates](Version-Updates) | Backstage version management |
+| [Patch Management](Patch-Management) | Creating and maintaining patches |
 
 ## Repository Stats
 
@@ -40,7 +40,7 @@ Welcome to the documentation for the `rhdh-plugin-export-overlays` repository.
 
 ## Status & Reports
 
-- [[Backstage Compatibility Report|Backstage-Compatibility-Report]] - Current compatibility status across workspaces
+- [Backstage Compatibility Report](Backstage-Compatibility-Report) - Current compatibility status across workspaces
 
 ## External Resources
 

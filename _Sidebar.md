@@ -1,16 +1,16 @@
 ### 📚 User Guide
-* [[Home]]
-* [[Getting Started|Getting-Started]]
-* [[Export Tools|Export-Tools]]
+* [Home](Home)
+* [Getting Started](Getting-Started)
+* [Export Tools](Export-Tools)
 
 ### 🔧 Plugin Maintenance
-* [[Plugin Owner Guide|Plugin-Owner-Guide]]
-* [[Metadata Synchronization|Metadata-Synchronization]]
-* [[Version Updates|Version-Updates]]
-* [[Patch Management|Patch-Management]]
+* [Plugin Owner Guide](Plugin-Owner-Guide)
+* [Metadata Synchronization](Metadata-Synchronization)
+* [Version Updates](Version-Updates)
+* [Patch Management](Patch-Management)
 
 ### 📊 Generated Reports
-* [[Backstage Compatibility Report|Backstage-Compatibility-Report]]
+* [Backstage Compatibility Report](Backstage-Compatibility-Report)
 
 ### 📈 Stats
 * **67** workspaces

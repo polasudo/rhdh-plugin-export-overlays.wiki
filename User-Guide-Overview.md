@@ -6,12 +6,12 @@ This guide covers the essential workflows for using the **rhdh-plugin-export-ove
 
 | Document | Description |
 |----------|-------------|
-| [[01 - Getting Started|Getting-Started]] | Core concepts, repository structure, and prerequisites |
-| [[02 - Export Tools|Export-Tools]] | Using the dynamic plugins export tools and CLI |
-| [[03 - Plugin Owner Responsibilities|Plugin-Owner-Guide]] | Ownership model and maintenance obligations |
-| [[04 - Metadata Synchronization|Metadata-Synchronization]] | Keeping source and overlay metadata in sync |
-| [[05 - Version Updates|Version-Updates]] | Updating Backstage target/minimum versions |
-| [[06 - Patch Management|Patch-Management]] | Creating, updating, and retiring patches |
+| [01 - Getting Started](Getting-Started) | Core concepts, repository structure, and prerequisites |
+| [02 - Export Tools](Export-Tools) | Using the dynamic plugins export tools and CLI |
+| [03 - Plugin Owner Responsibilities](Plugin-Owner-Guide) | Ownership model and maintenance obligations |
+| [04 - Metadata Synchronization](Metadata-Synchronization) | Keeping source and overlay metadata in sync |
+| [05 - Version Updates](Version-Updates) | Updating Backstage target/minimum versions |
+| [06 - Patch Management](Patch-Management) | Creating, updating, and retiring patches |
 
 ---
 
@@ -33,11 +33,11 @@ This guide covers the essential workflows for using the **rhdh-plugin-export-ove
 
 | Task | Start Here |
 |------|-----------|
-| Add a new plugin | [[01 - Getting Started|Getting-Started#adding-a-new-plugin]] |
-| Update plugin version | [[05 - Version Updates|Version-Updates]] |
-| Fix build failure | [[02 - Export Tools|Export-Tools#troubleshooting]] |
-| Sync metadata | [[04 - Metadata Synchronization|Metadata-Synchronization]] |
-| Create/update a patch | [[06 - Patch Management|Patch-Management]] |
+| Add a new plugin | [01 - Getting Started](Getting-Started#adding-a-new-plugin) |
+| Update plugin version | [05 - Version Updates](Version-Updates) |
+| Fix build failure | [02 - Export Tools](Export-Tools#troubleshooting) |
+| Sync metadata | [04 - Metadata Synchronization](Metadata-Synchronization) |
+| Create/update a patch | [06 - Patch Management](Patch-Management) |
 
 ---
 

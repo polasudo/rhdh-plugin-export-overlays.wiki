@@ -48,7 +48,7 @@ Your plugin exists in **two places** that must stay in sync:
 
 > ⚠️ **Warning:** Metadata drift causes build failures, incorrect catalog entries, and compatibility issues.
 
-See [[04 - Metadata Synchronization|Metadata-Synchronization]] for detailed procedures.
+See [04 - Metadata Synchronization](Metadata-Synchronization) for detailed procedures.
 
 ---
 
@@ -71,7 +71,7 @@ The target platform tracks Backstage releases. Your plugin must remain compatibl
 3. Update `repo-backstage-version` in `source.json`
 4. Update `supportedVersions` in metadata files
 
-See [[05 - Version Updates|Version-Updates]] for detailed procedures.
+See [05 - Version Updates](Version-Updates) for detailed procedures.
 
 ---
 
@@ -88,7 +88,7 @@ If your plugin requires patches:
 
 > ⚠️ **Warning:** Stale patches cause silent failures or unexpected behavior.
 
-See [[06 - Patch Management|Patch-Management]] for detailed procedures.
+See [06 - Patch Management](Patch-Management) for detailed procedures.
 
 ---
 
@@ -218,7 +218,7 @@ spec:
 | Issue | Where to Go |
 |-------|-------------|
 | Build failures | Check workflow logs, open issue |
-| Patch conflicts | See [[06 - Patch Management|Patch-Management]] |
+| Patch conflicts | See [06 - Patch Management](Patch-Management) |
 | Compatibility questions | Check [Backstage Compatibility wiki](https://github.com/redhat-developer/rhdh-plugin-export-overlays/wiki) |
 | Process questions | Open a discussion or issue |
 
@@ -226,6 +226,6 @@ spec:
 
 ## Next Steps
 
-- [[04 - Metadata Synchronization|Metadata-Synchronization]] – Detailed sync procedures
-- [[05 - Version Updates|Version-Updates]] – Version update guide
-- [[06 - Patch Management|Patch-Management]] – Patch maintenance
+- [04 - Metadata Synchronization](Metadata-Synchronization) – Detailed sync procedures
+- [05 - Version Updates](Version-Updates) – Version update guide
+- [06 - Patch Management](Patch-Management) – Patch maintenance
