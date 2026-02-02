@@ -448,6 +448,6 @@ dos2unix my-patch.patch
 
 ## Related Documentation
 
-- [[Export-Tools|02 - Export Tools]] – Overlays vs Patches comparison
-- [[Metadata-Synchronization|04 - Metadata Synchronization]] – Keeping versions in sync
-- [[Plugin-Owner-Guide|03 - Plugin Owner Responsibilities]] – Maintenance obligations
+- [[02 - Export Tools|Export-Tools]] – Overlays vs Patches comparison
+- [[04 - Metadata Synchronization|Metadata-Synchronization]] – Keeping versions in sync
+- [[03 - Plugin Owner Responsibilities|Plugin-Owner-Guide]] – Maintenance obligations

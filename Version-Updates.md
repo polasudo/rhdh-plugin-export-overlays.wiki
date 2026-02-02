@@ -348,5 +348,5 @@ git push origin backport-plugin-update-1.6
 
 ## Next Steps
 
-- [[Patch-Management|06 - Patch Management]] – When version updates require patches
-- [[Plugin-Owner-Guide|03 - Plugin Owner Responsibilities]] – Full ownership guide
+- [[06 - Patch Management|Patch-Management]] – When version updates require patches
+- [[03 - Plugin Owner Responsibilities|Plugin-Owner-Guide]] – Full ownership guide

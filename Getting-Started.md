@@ -230,5 +230,5 @@ plugins:
 
 ## Next Steps
 
-- [[Export-Tools|02 - Export Tools]] – Learn the CLI options
-- [[Plugin-Owner-Guide|03 - Plugin Owner Responsibilities]] – Understand your maintenance obligations
+- [[02 - Export Tools|Export-Tools]] – Learn the CLI options
+- [[03 - Plugin Owner Responsibilities|Plugin-Owner-Guide]] – Understand your maintenance obligations

@@ -268,5 +268,5 @@ The build process may verify that the source `package.json` matches expectations
 
 ## Next Steps
 
-- [[Version-Updates|05 - Version Updates]] – Backstage version update procedures
-- [[Patch-Management|06 - Patch Management]] – When source needs modification
+- [[05 - Version Updates|Version-Updates]] – Backstage version update procedures
+- [[06 - Patch Management|Patch-Management]] – When source needs modification

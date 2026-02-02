@@ -217,7 +217,7 @@ workspaces/backstage/plugins/api-docs-module-protoc-gen-doc/
 - Modifying package.json fields
 - Small, targeted source changes
 
-See [[Patch-Management|06 - Patch Management]] for details.
+See [[06 - Patch Management|Patch-Management]] for details.
 
 ---
 
@@ -263,5 +263,5 @@ See [[Patch-Management|06 - Patch Management]] for details.
 
 ## Next Steps
 
-- [[Plugin-Owner-Guide|03 - Plugin Owner Responsibilities]] – Understand maintenance obligations
-- [[Patch-Management|06 - Patch Management]] – Learn to create and maintain patches
+- [[03 - Plugin Owner Responsibilities|Plugin-Owner-Guide]] – Understand maintenance obligations
+- [[06 - Patch Management|Patch-Management]] – Learn to create and maintain patches
