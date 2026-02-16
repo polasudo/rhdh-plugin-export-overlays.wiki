@@ -13,7 +13,7 @@
 * [Backstage Compatibility Report](Backstage-Compatibility-Report)
 
 ### 📈 Stats
-* **66** workspaces
+* **67** workspaces
 * **7** with patches
 
 ### 🔗 External Resources
