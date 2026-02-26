@@ -11,6 +11,8 @@
 
 ### 📊 Generated Reports
 * [Backstage Compatibility Report](Backstage-Compatibility-Report)
+* [Workspace Status Reports](Workspace-Status-Reports)
+  * [main](main)
 
 ### 📈 Stats
 * **67** workspaces

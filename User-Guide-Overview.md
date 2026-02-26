@@ -38,6 +38,7 @@ This guide covers the essential workflows for using the **rhdh-plugin-export-ove
 | Fix build failure | [02 - Export Tools](Export-Tools#troubleshooting) |
 | Sync metadata | [04 - Metadata Synchronization](Metadata-Synchronization) |
 | Create/update a patch | [06 - Patch Management](Patch-Management) |
+| Check branch workspace status reports | [Workspace Status Reports](Workspace-Status-Reports) |
 
 ---
 
