@@ -33,7 +33,7 @@ Welcome to the documentation for the `rhdh-plugin-export-overlays` repository.
 
 | Metric | Count |
 |--------|-------|
-| Total Workspaces | 67 |
+| Total Workspaces | 68 |
 | Workspaces with Patches | 7 |
 
 > 🔄 *Auto-generated from repository structure*
@@ -49,4 +49,4 @@ Welcome to the documentation for the `rhdh-plugin-export-overlays` repository.
 - [Backstage Official Documentation](https://backstage.io/docs)
 
 ---
-*Last synced: 2026-03-23*
+*Last synced: 2026-03-30*
