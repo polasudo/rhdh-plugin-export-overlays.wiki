@@ -28,13 +28,13 @@ The export tooling is provided by the `@red-hat-developer-hub/cli` package (spec
 
 | Component | Version |
 |-----------|---------|
-| Backstage | `1.45.3` |
-| Node.js | `22.19.0` |
-| CLI | `@red-hat-developer-hub/cli@1.9.1` |
+| Backstage | `1.48.3` |
+| Node.js | `22.22.0` |
+| CLI | `@red-hat-developer-hub/cli@1.10.2` |
 
 ```bash
 # Install/run the CLI
-npx @red-hat-developer-hub/cli@1.9.1 plugin export
+npx @red-hat-developer-hub/cli@1.10.2 plugin export
 ```
 
 > 📖 **Version Matrix:** Ensure CLI version matches your target platform version. See [versions.json](../versions.json) for current values.
