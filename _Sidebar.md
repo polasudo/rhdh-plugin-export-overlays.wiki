@@ -15,8 +15,8 @@
   * [main](main)
 
 ### 📈 Stats
-* **67** workspaces
-* **7** with patches
+* **64** workspaces
+* **11** with patches
 
 ### 🔗 External Resources
 * [Dynamic Plugins Docs](https://github.com/redhat-developer/rhdh/tree/main/docs/dynamic-plugins)
