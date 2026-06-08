@@ -12,6 +12,7 @@ This guide covers the essential workflows for using the **rhdh-plugin-export-ove
 | [04 - Metadata Synchronization](Metadata-Synchronization) | Keeping source and overlay metadata in sync |
 | [05 - Version Updates](Version-Updates) | Updating Backstage target/minimum versions |
 | [06 - Patch Management](Patch-Management) | Creating, updating, and retiring patches |
+| [07 - Plugin Catalog Index](Plugin-Catalog-Index-Generation) | How the catalog index is built, published, and monitored |
 
 ---
 

@@ -8,14 +8,16 @@
 * [Metadata Synchronization](Metadata-Synchronization)
 * [Version Updates](Version-Updates)
 * [Patch Management](Patch-Management)
+* [Plugin Catalog Index](Plugin-Catalog-Index-Generation)
 
 ### 📊 Generated Reports
 * [Backstage Compatibility Report](Backstage-Compatibility-Report)
 * [Workspace Status Reports](Workspace-Status-Reports)
   * [main](main)
+* [Plugin Catalog Index Status](Plugin-Catalog-Index-Status)
 
 ### 📈 Stats
-* **64** workspaces
+* **65** workspaces
 * **11** with patches
 
 ### 🔗 External Resources
