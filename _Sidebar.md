@@ -15,10 +15,11 @@
 * [Workspace Status Reports](Workspace-Status-Reports)
   * [main](main)
 * [Plugin Catalog Index Status](Plugin-Catalog-Index-Status)
+  * [main](Plugin-Catalog-Status-main)
 
 ### 📈 Stats
-* **65** workspaces
-* **11** with patches
+* **64** workspaces
+* **10** with patches
 
 ### 🔗 External Resources
 * [Dynamic Plugins Docs](https://github.com/redhat-developer/rhdh/tree/main/docs/dynamic-plugins)
