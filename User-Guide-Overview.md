@@ -29,6 +29,10 @@ This guide covers the essential workflows for using the **rhdh-plugin-export-ove
 | `workspaces/[name]/metadata/*.yaml` | Package entity definitions |
 | `workspaces/[name]/patches/*.patch` | Unified diff patches |
 | `workspaces/[name]/plugins/[plugin]/` | Plugin-specific overlays |
+| `catalog-entities/extensions/plugins/*.yaml` | Plugin entities for Extensions catalog (required only if PM approved) |
+| `catalog-entities/extensions/collections/*.yaml` | Collection groupings (required only if PM approved) |
+| `rhdh-community-packages.txt` / `rhdh-supported-packages.txt` | Curated Optional Extras / Supported Plugins catalog tier lists (required only if PM approved; support level is in metadata YAML) |
+| `default.packages.yaml` | GA packages under `enabled:` / `disabled:` (required only if PM approved; GA only) |
 
 ### Common Workflows
 
@@ -49,7 +53,7 @@ This guide covers the essential workflows for using the **rhdh-plugin-export-ove
 |-----------|---------|
 | Backstage | `1.52.0` |
 | Node.js | `24.14.0` |
-| CLI | `@red-hat-developer-hub/cli@1.11.2` |
+| CLI | `@red-hat-developer-hub/cli@1.11.4` |
 
 > 🔄 *Auto-generated when synced to wiki*
 
